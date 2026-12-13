@@ -1,0 +1,6 @@
+scikit-learn
+rank-bm25
+numpy
+pytest
+# optional, for the embedding retriever (python evaluate.py --embeddings):
+# sentence-transformers
