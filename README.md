@@ -38,4 +38,4 @@ Both methods miss the same two questions at rank 1. One example is "Why is accur
 
 - The test set is small. One question is about 4 percentage points, so the difference between TF-IDF and BM25 is not strong evidence.
 - TF-IDF and BM25 match words, so they cannot find a document that has the same meaning but different words. That is why the optional embedding retriever is included.
-- The corpus is 12 short notes that I wrote for testing, not a real document collection.
+- The corpus is 12 short notes written for testing, not a real document collection.
